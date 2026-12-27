@@ -202,6 +202,26 @@
   confidence: medium
   last_verified: '2026-09-16'
 - category: Governance, Risk & Policy Mapping
+  name: GRCompliance Core
+  url: https://github.com/Sectutor/GRCompliance-Core
+  description: Self-hosted GRC platform for risks, controls, policies and evidence whose open-source edition
+    includes a NIS2 wizard for classifying essential and important entities.
+  subcategory: NIS2
+  tags:
+  - nis2
+  - iso27001
+  - grc
+  - self-hosted
+  entry_type: Tool
+  country_or_body: United Kingdom/Intellfence
+  hosting_note: '[Open Source]'
+  license: AGPL-3.0-only
+  notes: The publisher also sells a closed-source Premium edition, and the remaining NIS2 modules (security
+    measures, incident reporting, supply chain, entity registry) are reserved for it. The publisher's
+    terms give a London address.
+  confidence: medium
+  last_verified: '2026-12-27'
+- category: Governance, Risk & Policy Mapping
   name: NIS2 Scope and Awareness Resources
   url: https://www.enisa.europa.eu/topics/awareness-and-cyber-hygiene/raising-awareness-campaigns/network-and-information-systems-directive-2-nis2
   description: ENISA provides implementation-oriented NIS2 scope, obligations, and awareness resources

@@ -9,7 +9,7 @@ maintainer rather than through a specific regulation.
 
 ## NIS2
 
-*Directive (EU) 2022/2555* - 26 entries
+*Directive (EU) 2022/2555* - 27 entries
 
 - [anssi-nis2](https://github.com/betagouv/anssi-nis2) - Source code behind ANSSI's public platform guiding French entities through NIS2 Directive applicability and their resulting obligations. 🇫🇷 `France/ANSSI` <sub>Governance, Risk & Policy Mapping</sub>
 - [CyberFundamentals (CyFun) in Ireland](https://www.ncsc.gov.ie/CyFun/) - Irish NCSC page for the CyberFundamentals scheme, a tiered framework developed in Belgium that entities can use to organise and evidence NIS2 security measures. 🇮🇪 `Ireland/NCSC` <sub>Governance, Risk & Policy Mapping</sub>
@@ -19,6 +19,7 @@ maintainer rather than through a specific regulation.
 - [ENISA NIS360](https://www.enisa.europa.eu/enisa-nis360-2026) - Annual ENISA report assessing the cybersecurity maturity and criticality of the sectors of high criticality listed in Annex I of the NIS2 Directive. 🇪🇺 `EU/ENISA` <sub>Threat Intelligence</sub>
 - [ENISA Procurement Guidelines for Hospitals and Healthcare Providers](https://www.enisa.europa.eu/publications/procurement-guidelines-for-the-cybersecurity-of-hospitals-and-healthcare-providers) - ENISA guidelines for building cybersecurity requirements into every phase of healthcare procurement, aligned with NIS2, medical device, GDPR and EHDS rules. 🇪🇺 `EU/ENISA` <sub>Cyber-Physical Security</sub>
 - [EU-CyCLONe](https://www.enisa.europa.eu/topics/eu-incident-response-and-cyber-crisis-management/eu-cyclone) - The EU Cyber Crisis Liaison Organisation Network formalised by NIS2 Article 16, through which ENISA supports Member State crisis authorities with shared situational awareness. 🇪🇺 `EU/ENISA` <sub>Threat Intelligence</sub>
+- [GRCompliance Core](https://github.com/Sectutor/GRCompliance-Core) - Self-hosted GRC platform for risks, controls, policies and evidence whose open-source edition includes a NIS2 wizard for classifying essential and important entities. 🇬🇧 `United Kingdom/Intellfence` <sub>Governance, Risk & Policy Mapping</sub>
 - [Greek National Cybersecurity Authority](https://cyber.gov.gr/) - Greece's national cybersecurity authority, responsible for NIS2 regulatory oversight, incident coordination and requirements for essential and important entities. 🇬🇷 `Greece/NCSA` <sub>National Cybersecurity Authorities & Standards</sub>
 - [Ireland NCSC NIS2 Guidance](https://www.ncsc.gov.ie/nis2/) - Ireland's NCSC hub for NIS2 transposition guidance, including draft risk-management measures, a scope self-assessment tool and its recommendation of the CyFun framework. 🇮🇪 `Ireland/NCSC` <sub>National Cybersecurity Authorities & Standards</sub>
 - [Kybernetická bezpečnost obcí](https://portal.nukib.gov.cz/storage/uploads/2026/01/05/podpurny-material-obce_v1-1_uid_695bc95eab8c0.pdf) - Czech guidance explaining how municipalities meet the national cybersecurity act and introduce the required security measures. 🇨🇿 `Czechia/NÚKIB` <sub>National Cybersecurity Authorities & Standards</sub>

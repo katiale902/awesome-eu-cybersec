@@ -15,7 +15,7 @@
 
 [![Validate](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/validate.yml)
 [![Link check](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml/badge.svg)](https://github.com/mdiamantino/awesome-eu-cybersec/actions/workflows/link-check.yml)
-[![Entries](https://img.shields.io/badge/entries-324-0B5FFF)](#contents)
+[![Entries](https://img.shields.io/badge/entries-325-0B5FFF)](#contents)
 [![Countries](https://img.shields.io/badge/countries%20%26%20bodies-31-0B5FFF)](#coverage)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey.svg)](LICENSE)
 
@@ -82,8 +82,8 @@ Worth a second look before you rely on it.
 
 ## Contents
 
-- [🧭 Governance, Risk & Policy Mapping](#-governance-risk--policy-mapping) (21)
-  - [NIS2](#nis2) (7)
+- [🧭 Governance, Risk & Policy Mapping](#-governance-risk--policy-mapping) (22)
+  - [NIS2](#nis2) (8)
   - [GDPR and PETs](#gdpr-and-pets) (5)
   - [EU AI Act](#eu-ai-act) (6)
   - [EU Certification and Governance Schemes](#eu-certification-and-governance-schemes) (3)
@@ -183,6 +183,8 @@ Horizontal EU regulation: NIS2, GDPR and privacy-enhancing technologies, the EU 
   <br><sub>Voluntary and not a presumption of NIS2 compliance. Ireland is a co-owner of the scheme; the Belgian originals are published by the CCB.</sub>
 - [Cybersecurity Roles and Skills for NIS2 Entities](https://www.enisa.europa.eu/publications/cybersecurity-roles-and-skills-for-nis2-essential-and-important-entities) - ENISA guidance mapping the obligations of NIS2 essential and important entities to professional roles in the European Cybersecurity Skills Framework. 🇪🇺 `EU/ENISA` `Guideline`
 - [ENISA Handbook for Cyber Stress Tests](https://www.enisa.europa.eu/publications/handbook-for-cyber-stress-tests) - ENISA handbook for national and sectoral authorities running cyber stress tests of critical sectors under NIS2, also usable under DORA and the CER Directive. 🇪🇺 `EU/ENISA` `Guideline`
+- [GRCompliance Core](https://github.com/Sectutor/GRCompliance-Core) - Self-hosted GRC platform for risks, controls, policies and evidence whose open-source edition includes a NIS2 wizard for classifying essential and important entities. 🇬🇧 `United Kingdom/Intellfence` `Tool` `[Open Source]` `AGPL-3.0-only` ⚠️
+  <br><sub>The publisher also sells a closed-source Premium edition, and the remaining NIS2 modules (security measures, incident reporting, supply chain, entity registry) are reserved for it. The publisher's terms give a London address.</sub>
 - [NIS2 Scope and Awareness Resources](https://www.enisa.europa.eu/topics/awareness-and-cyber-hygiene/raising-awareness-campaigns/network-and-information-systems-directive-2-nis2) - ENISA provides implementation-oriented NIS2 scope, obligations, and awareness resources for covered entities. 🇪🇺 `EU/ENISA` `Guideline`
 - [NIS2 Technical Implementation Guidance](https://www.enisa.europa.eu/publications/nis2-technical-implementation-guidance) - ENISA guidance translates the NIS2 implementing act into technical cybersecurity risk-management measures. 🇪🇺 `EU/ENISA` `Guideline`
 - [nis2-public](https://github.com/fabriziosalmi/nis2-public) - This open-source repository provides NIS2-oriented posture-management controls and reporting. 🇮🇹 `Italy/Community` `Tool` `[Open Source]` `AGPL-3.0` ⚠️
@@ -817,11 +819,11 @@ One section per national authority, listing its flagship standards, frameworks a
 
 ## Coverage
 
-324 verified entries spanning 31 countries and EU bodies, 83 of them open-source tooling. The uneven distribution is real: some sectors have a mature European toolchain, others have a regulation and not much else yet.
+325 verified entries spanning 31 countries and EU bodies, 84 of them open-source tooling. The uneven distribution is real: some sectors have a mature European toolchain, others have a regulation and not much else yet.
 
 | Category | Entries |
 | --- | ---: |
-| Governance, Risk & Policy Mapping | 21 |
+| Governance, Risk & Policy Mapping | 22 |
 | Financial Sector Resilience (DORA) | 25 |
 | Software Supply Chain & Product Security (CRA) | 26 |
 | Sovereign Identity & Trust (eIDAS) | 29 |
@@ -847,6 +849,7 @@ One section per national authority, listing its flagship standards, frameworks a
 | 🇨🇿 Czechia | 6 |
 | 🇧🇪 Belgium | 5 |
 | 🇦🇹 Austria | 4 |
+| 🇬🇧 United Kingdom | 3 |
 | 🇪🇪 Estonia | 3 |
 | 🇩🇰 Denmark | 3 |
 | 🇨🇭 Switzerland | 2 |
@@ -856,7 +859,6 @@ One section per national authority, listing its flagship standards, frameworks a
 | 🇫🇮 Finland | 2 |
 | 🇬🇷 Greece | 2 |
 | 🇸🇪 Sweden | 2 |
-| 🇬🇧 United Kingdom | 2 |
 | 🇸🇮 Slovenia | 2 |
 | 🇭🇺 Hungary | 1 |
 | 🇱🇻 Latvia | 1 |
@@ -869,7 +871,7 @@ One section per national authority, listing its flagship standards, frameworks a
 
 | Resource type | Entries |
 | --- | ---: |
-| Tool | 93 |
+| Tool | 94 |
 | Guideline | 87 |
 | Framework | 51 |
 | Standard | 37 |
