@@ -427,7 +427,7 @@ NIS2 Annex I and II operational technology: energy and ICS, transport and automo
 - [ENISA Cyber Risk Management for Ports](https://www.enisa.europa.eu/publications/guidelines-cyber-risk-management-for-ports) - ENISA provides a risk-management methodology tailored to European port ecosystems. 🇪🇺 `EU/ENISA` `Guideline`
 - [ENISA Port Cybersecurity Good Practices](https://www.enisa.europa.eu/publications/port-cybersecurity-good-practices-for-cybersecurity-in-the-maritime-sector) - ENISA identifies cybersecurity practices for European port authorities and operators. 🇪🇺 `EU/ENISA` `Guideline`
 - [IAPH Cybersecurity Guidelines for Ports and Port Facilities](https://sustainableworldports.org/wp-content/uploads/IAPH-Cybersecurity-Guidelines-version-1_0.pdf) - IAPH guidance on cyber risk management, IT and OT security, incident response and recovery for port authorities and operators, including those in the EU. 🌐 `International/IAPH` `Guideline`
-  <br><sub>Supports cybersecurity risk management for EU port operators within the scope of NIS2 but does not establish NIS2 compliance.</sub>
+  <br><sub>The 2021 first edition supplements IMO maritime cyber risk management guidance with port-specific practices relevant to EU operators; it is not EU regulatory implementation guidance.</sub>
 
 ### Aerospace and Space Telemetry
 

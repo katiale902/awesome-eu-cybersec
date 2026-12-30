@@ -2351,8 +2351,8 @@
   country_or_body: International/IAPH
   confidence: high
   last_verified: '2026-12-30'
-  notes: Supports cybersecurity risk management for EU port operators within the scope of NIS2 but does
-    not establish NIS2 compliance.
+  notes: The 2021 first edition supplements IMO maritime cyber risk management guidance with port-specific
+    practices relevant to EU operators; it is not EU regulatory implementation guidance.
 - category: Cyber-Physical Security
   name: CLC/TS 50701 Railway Cybersecurity
   url: https://www.cencenelec.eu/news-events/news/2021/eninthespotlight/2021-06-10-new-clc-ts-50701-railways-cybersecurity/
