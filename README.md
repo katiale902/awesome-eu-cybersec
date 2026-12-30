@@ -267,12 +267,12 @@ Regulation (EU) 2024/2847 implementation: conformity assessment, SBOM and vulner
 
 - [BSI Cyber Resilience Act Guidance](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Cyber_Resilience_Act/cyber_resilience_act.html) - BSI guidance explains operational product-security obligations under the EU Cyber Resilience Act. 🇩🇪 `Germany/BSI` `Guideline`
 - [BSI TR-03183 Cyber Resilience Requirements](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Technische-Richtlinien/TR-nach-Thema-sortiert/tr03183/tr-03183.html) - BSI technical guideline specifying the SBOM, vulnerability-reporting and conformity requirements that operationalise the EU Cyber Resilience Act for manufacturers. 🇩🇪 `Germany/BSI` `Guideline`
-- [CRA Brief Guide for Open Source Developers](https://best.openssf.org/CRA-Brief-Guide-for-OSS-Developers.html) - OpenSSF guide explaining, against the EU Cyber Resilience Act text, when individual open-source contributors rather than commercial manufacturers fall under the Regulation. 🇪🇺 `International/OpenSSF` `Guideline`
+- [CRA Brief Guide for Open Source Developers](https://best.openssf.org/CRA-Brief-Guide-for-OSS-Developers.html) - OpenSSF guide explaining, against the EU Cyber Resilience Act text, when individual open-source contributors rather than commercial manufacturers fall under the Regulation. 🌐 `International/OpenSSF` `Guideline`
 - [ENISA Secure by Design and Default Playbook](https://www.enisa.europa.eu/publications/enisa-secure-by-design-and-default-playbook) - ENISA playbook turning secure by design and secure by default principles into repeatable actions for SMEs that make products with digital elements. 🇪🇺 `EU/ENISA` `Guideline`
 - [ENISA Technical Advisory on Secure Update Mechanisms](https://www.enisa.europa.eu/publications/enisa-technical-advisory-on-secure-update-mechanisms) - ENISA guidance for manufacturers of products with digital elements on designing and operating update mechanisms, including threats and mitigating controls. 🇪🇺 `EU/ENISA` `Guideline`
 - [European Commission CRA Implementation Portal](https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act) - The Commission portal consolidates implementation material for the EU Cyber Resilience Act, including open-source software considerations. 🇪🇺 `EU/European Commission` `Guideline`
 - [Open Regulatory Compliance Working Group](https://orcwg.org/) - Eclipse Foundation working group producing community guidance, FAQs and a resource hub to help open-source maintainers meet EU Cyber Resilience Act obligations. 🇪🇺 `EU/Eclipse Foundation` `Framework`
-- [OSS Stewards Obligations Checklist](https://policy.openssf.org/CRA/checklists/OSS_Stewards_Obligations_Checklist.html) - OpenSSF checklist translating the EU Cyber Resilience Act Article 24 open-source steward duties into concrete verifiable compliance steps. 🇪🇺 `International/OpenSSF` `Guideline`
+- [OSS Stewards Obligations Checklist](https://policy.openssf.org/CRA/checklists/OSS_Stewards_Obligations_Checklist.html) - OpenSSF checklist translating the EU Cyber Resilience Act Article 24 open-source steward duties into concrete verifiable compliance steps. 🌐 `International/OpenSSF` `Guideline`
 
 ### Conformity Assessment
 
@@ -426,7 +426,7 @@ NIS2 Annex I and II operational technology: energy and ICS, transport and automo
 - [EMSA Guidance on Cybersecurity Onboard Ships](https://www.emsa.europa.eu/publications/inventories/item/5074-guidance-on-how-to-address-cybersecurity-onboard-ships-during-audits,-controls,-verifications-and-inspections.html) - European Maritime Safety Agency guidance for inspectors assessing cybersecurity onboard EU-flagged ships during audits, controls, verifications and inspections. 🇪🇺 `EU/EMSA` `Guideline`
 - [ENISA Cyber Risk Management for Ports](https://www.enisa.europa.eu/publications/guidelines-cyber-risk-management-for-ports) - ENISA provides a risk-management methodology tailored to European port ecosystems. 🇪🇺 `EU/ENISA` `Guideline`
 - [ENISA Port Cybersecurity Good Practices](https://www.enisa.europa.eu/publications/port-cybersecurity-good-practices-for-cybersecurity-in-the-maritime-sector) - ENISA identifies cybersecurity practices for European port authorities and operators. 🇪🇺 `EU/ENISA` `Guideline`
-- [IAPH Cybersecurity Guidelines for Ports and Port Facilities](https://sustainableworldports.org/wp-content/uploads/IAPH-Cybersecurity-Guidelines-version-1_0.pdf) - IAPH guidance on cyber risk management, IT and OT security, incident response and recovery for port authorities and operators, including those subject to NIS2. 🇪🇺 `International/IAPH` `Guideline`
+- [IAPH Cybersecurity Guidelines for Ports and Port Facilities](https://sustainableworldports.org/wp-content/uploads/IAPH-Cybersecurity-Guidelines-version-1_0.pdf) - IAPH guidance on cyber risk management, IT and OT security, incident response and recovery for port authorities and operators, including those in the EU. 🌐 `International/IAPH` `Guideline`
   <br><sub>Supports cybersecurity risk management for EU port operators within the scope of NIS2 but does not establish NIS2 compliance.</sub>
 
 ### Aerospace and Space Telemetry
@@ -852,7 +852,7 @@ One section per national authority, listing its flagship standards, frameworks a
 | 🇧🇪 Belgium | 5 |
 | 🇦🇹 Austria | 4 |
 | 🇬🇧 United Kingdom | 3 |
-| 🇪🇺 International | 3 |
+| 🌐 International | 3 |
 | 🇪🇪 Estonia | 3 |
 | 🇩🇰 Denmark | 3 |
 | 🇨🇭 Switzerland | 2 |
