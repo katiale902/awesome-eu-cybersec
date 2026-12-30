@@ -9,7 +9,7 @@ maintainer rather than through a specific regulation.
 
 ## NIS2
 
-*Directive (EU) 2022/2555* - 27 entries
+*Directive (EU) 2022/2555* - 28 entries
 
 - [anssi-nis2](https://github.com/betagouv/anssi-nis2) - Source code behind ANSSI's public platform guiding French entities through NIS2 Directive applicability and their resulting obligations. 🇫🇷 `France/ANSSI` <sub>Governance, Risk & Policy Mapping</sub>
 - [CyberFundamentals (CyFun) in Ireland](https://www.ncsc.gov.ie/CyFun/) - Irish NCSC page for the CyberFundamentals scheme, a tiered framework developed in Belgium that entities can use to organise and evidence NIS2 security measures. 🇮🇪 `Ireland/NCSC` <sub>Governance, Risk & Policy Mapping</sub>
@@ -21,6 +21,7 @@ maintainer rather than through a specific regulation.
 - [EU-CyCLONe](https://www.enisa.europa.eu/topics/eu-incident-response-and-cyber-crisis-management/eu-cyclone) - The EU Cyber Crisis Liaison Organisation Network formalised by NIS2 Article 16, through which ENISA supports Member State crisis authorities with shared situational awareness. 🇪🇺 `EU/ENISA` <sub>Threat Intelligence</sub>
 - [GRCompliance Core](https://github.com/Sectutor/GRCompliance-Core) - Self-hosted GRC platform for risks, controls, policies and evidence whose open-source edition includes a NIS2 wizard for classifying essential and important entities. 🇬🇧 `United Kingdom/Intellfence` <sub>Governance, Risk & Policy Mapping</sub>
 - [Greek National Cybersecurity Authority](https://cyber.gov.gr/) - Greece's national cybersecurity authority, responsible for NIS2 regulatory oversight, incident coordination and requirements for essential and important entities. 🇬🇷 `Greece/NCSA` <sub>National Cybersecurity Authorities & Standards</sub>
+- [IAPH Cybersecurity Guidelines for Ports and Port Facilities](https://sustainableworldports.org/wp-content/uploads/IAPH-Cybersecurity-Guidelines-version-1_0.pdf) - IAPH guidance on cyber risk management, IT and OT security, incident response and recovery for port authorities and operators, including those subject to NIS2. 🇪🇺 `International/IAPH` <sub>Cyber-Physical Security</sub>
 - [Ireland NCSC NIS2 Guidance](https://www.ncsc.gov.ie/nis2/) - Ireland's NCSC hub for NIS2 transposition guidance, including draft risk-management measures, a scope self-assessment tool and its recommendation of the CyFun framework. 🇮🇪 `Ireland/NCSC` <sub>National Cybersecurity Authorities & Standards</sub>
 - [Kybernetická bezpečnost obcí](https://portal.nukib.gov.cz/storage/uploads/2026/01/05/podpurny-material-obce_v1-1_uid_695bc95eab8c0.pdf) - Czech guidance explaining how municipalities meet the national cybersecurity act and introduce the required security measures. 🇨🇿 `Czechia/NÚKIB` <sub>National Cybersecurity Authorities & Standards</sub>
 - [Linee guida NIS: gestione degli incidenti](https://www.acn.gov.it/portale/documents/d/guest/definizione-del-processo-di-gestione-degli-incidenti-di-sicurezza-informatica) - Italian guidelines for defining a security incident management process consistent with the baseline specifications of the national NIS2 decree. 🇮🇹 `Italy/ACN` <sub>National Cybersecurity Authorities & Standards</sub>
